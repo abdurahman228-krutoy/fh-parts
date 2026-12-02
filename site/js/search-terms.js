@@ -7,6 +7,7 @@
     "Lexus LX 470": "лх470 лх 470 lx470 lx 470 лексус lexus лх",
     "Lexus GX 460": "гх460 гх 460 gx460 gx 460 лексус lexus гх",
     "Lexus GX 470": "гх470 гх 470 gx470 gx 470 лексус lexus гх",
+    "Lexus LX 600": "лх600 лх 600 lx600 lx 600 лексус lexus лх",
     "Land Cruiser 300": "лк300 лк 300 lc300 lc 300 ленд лэнд крузер крузак тлк land cruiser 300",
     "Land Cruiser 200": "лк200 лк 200 lc200 lc 200 ленд лэнд крузер крузак тлк land cruiser 200",
     "Land Cruiser 100": "лк100 лк 100 lc100 lc 100 ленд лэнд крузер крузак тлк land cruiser 100",
