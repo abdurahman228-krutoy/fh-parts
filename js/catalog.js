@@ -11,7 +11,7 @@
 
   /* Индекс для поиска */
   PRODUCTS.forEach(function (p) {
-    p._hay = U.norm([p.title, p.short, p.description, p.keywords, U.categoryName(p.category), (p.models || []).join(" "), (p.lot || []).join(" ")].join(" "));
+    p._hay = U.norm([p.title, p.short, p.description, p.keywords, U.categoryName(p.category), (p.models || []).join(" "), (p.lot || []).join(" "), window.SEARCH_TERMS.modelAliases(p.models)].join(" "));
     p._hayCompact = p._hay.replace(/ /g, "");
   });
 
@@ -21,7 +21,9 @@
     var q = U.norm(state.q);
     if (!q) return true;
     return q.split(" ").every(function (t) {
-      return p._hay.indexOf(t) !== -1 || p._hayCompact.indexOf(t) !== -1;
+      return window.SEARCH_TERMS.expand(t).some(function (v) {
+        return p._hay.indexOf(v) !== -1 || p._hayCompact.indexOf(v) !== -1;
+      });
     });
   }
 
