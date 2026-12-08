@@ -50,7 +50,7 @@
 
   function renderChips() {
     if (!$("catChips")) {
-      $("quick").innerHTML = ["Land Cruiser 200", "Lexus LX 570", "Prado 150", "Lexus LX 470", "Prado 250"].map(function (m) {
+      $("quick").innerHTML = ["Land Cruiser 200", "Land Cruiser 100", "Lexus LX 570", "Lexus LX 470", "Prado 150", "Prado 120", "Lexus GX 470", "Prado 250"].map(function (m) {
         return '<button type="button" data-quick-model="' + U.esc(m) + '">' + U.esc(m) + '</button>';
       }).join("");
       return;
@@ -65,7 +65,7 @@
     }).join("");
     $("modelChips").innerHTML = mc;
 
-    $("quick").innerHTML = ["Land Cruiser 200", "Lexus LX 570", "Prado 150", "Lexus LX 470", "Prado 250"].map(function (m) {
+    $("quick").innerHTML = ["Land Cruiser 200", "Land Cruiser 100", "Lexus LX 570", "Lexus LX 470", "Prado 150", "Prado 120", "Lexus GX 470", "Prado 250"].map(function (m) {
       return '<button type="button" data-quick-model="' + U.esc(m) + '">' + U.esc(m) + '</button>';
     }).join("");
   }

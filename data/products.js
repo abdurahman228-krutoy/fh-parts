@@ -177,7 +177,7 @@ window.PRODUCTS = [
   },
   {
     id: "lx470-console-trim",
-    title: "Накладка центральной консоли Lexus LX 470 (дерево)",
+    title: "Накладка центральной консоли Lexus LX 470 / Land Cruiser 100 (дерево)",
     category: "interior",
     models: ["Lexus LX 470", "Land Cruiser 100"],
     short: "Деревянная панель консоли с накладками и подлокотником.",
@@ -188,7 +188,7 @@ window.PRODUCTS = [
   },
   {
     id: "door-handles",
-    title: "Внутренние ручки дверей Toyota Land Cruiser / Lexus LX",
+    title: "Внутренние ручки дверей Land Cruiser 100 / Lexus LX 470",
     category: "interior",
     models: ["Land Cruiser 100", "Lexus LX 470"],
     short: "Комплекты ручек: серые, бежевые и светлые.",
@@ -221,7 +221,7 @@ window.PRODUCTS = [
   },
   {
     id: "lx470-climate-panel",
-    title: "Панель магнитолы и климата Lexus LX 470 (дерево)",
+    title: "Панель магнитолы и климата Lexus LX 470 / Land Cruiser 100 (дерево)",
     category: "climate",
     models: ["Lexus LX 470", "Land Cruiser 100"],
     short: "Центральная панель с деревянной отделкой и блоком климата.",
@@ -256,12 +256,12 @@ window.PRODUCTS = [
     id: "mufflers",
     title: "Глушители (задние банки)",
     category: "engine",
-    models: [],
+    models: ["Land Cruiser 200"],
     short: "Три глушителя с трубами.",
     description: "Три задних глушителя с выпускными трубами. Пометки на корпусе нанесены краской. Модель автомобиля уточняйте в WhatsApp.",
     lot: ["Глушитель, 3 шт."],
     images: ["img/11-mufflers.jpg"],
-    keywords: "глушитель выхлоп выхлопная система банка"
+    keywords: "глушитель выхлоп выхлопная система банка ленд крузер 200 лк200 lc200"
   },
   {
     id: "fuel-tanks",
@@ -320,7 +320,7 @@ window.PRODUCTS = [
   },
   {
     id: "lx470-roof",
-    title: "Крыша с люком и рейлингами Lexus LX 470",
+    title: "Крыша с люком и рейлингами Lexus LX 470 / Land Cruiser 100",
     category: "body",
     models: ["Lexus LX 470", "Land Cruiser 100"],
     short: "Крыша кузова с люком и поперечными рейлингами.",
@@ -331,7 +331,7 @@ window.PRODUCTS = [
   },
   {
     id: "lx470-console-wood",
-    title: "Центральная консоль LX 470 под дерево, магнитола и климат",
+    title: "Центральная консоль LX 470 / Land Cruiser 100 под дерево, магнитола и климат",
     category: "interior",
     models: ["Lexus LX 470", "Land Cruiser 100"],
     short: "Панель с магнитолой Nakamichi, блоком климата и вставками под дерево.",
@@ -355,12 +355,12 @@ window.PRODUCTS = [
     id: "engines-v8-v6",
     title: "Двигатели Lexus и Toyota V8 и V6",
     category: "engine",
-    models: ["Lexus LX 470", "Lexus LX 570", "Land Cruiser 100", "Land Cruiser 200"],
+    models: ["Lexus LX 470", "Lexus LX 570", "Land Cruiser 100", "Land Cruiser 200", "Lexus GX 470", "Prado 120"],
     short: "Контрактные двигатели V8 и V6, в наличии несколько штук.",
     description: "На складе несколько контрактных двигателей: V8 4.7 Lexus, V8 32 valve и V6 VVT-i Toyota. Есть двигатели в сборе с навесным. Нужный мотор подберём по VIN, пришлём фото и видео запуска. Цену и сроки доставки уточняйте в WhatsApp.",
     lot: ["Двигатель V8 4.7", "Двигатель V8 32 valve", "Двигатель V6 VVT-i"],
     images: ["img/44-engines-v8-v6.jpg", "img/61-engines-1.jpg"],
-    keywords: "двигатель мотор двс v8 v6 4.7 uz 2uz 1uz vvti контрактный лексус тойота ленд крузер 100 200 лх470 лх570"
+    keywords: "двигатель мотор двс v8 v6 4.7 uz 2uz 1uz vvti контрактный лексус тойота ленд крузер 100 200 лх470 лх570 гх 470 gx470 прадо 120 prado120"
   },
   {
     id: "lx570-door-moldings",
@@ -474,7 +474,7 @@ window.PRODUCTS = [
   },
   {
     id: "console-nav-panel",
-    title: "Центральная панель с магнитолой и дисплеем Lexus LX 470",
+    title: "Центральная панель с магнитолой и дисплеем Lexus LX 470 / Land Cruiser 100",
     category: "interior",
     models: ["Lexus LX 470", "Land Cruiser 100"],
     short: "Панель с магнитолой, монитором и вставками под дерево.",
@@ -595,14 +595,14 @@ window.PRODUCTS = [
   },
   {
     id: "prado-front-doors",
-    title: "Двери передние Prado (синяя и белая GX-R)",
+    title: "Двери передние Prado 120 / Lexus GX 470 (синяя) и Land Cruiser GX-R (белая)",
     category: "body",
-    models: [],
+    models: ["Prado 120", "Lexus GX 470"],
     short: "Передние двери разных поколений Prado.",
     description: "Передние двери Land Cruiser Prado: тёмно-синяя и белая с полосами GX-R. Какое поколение подходит, уточняйте по VIN в WhatsApp.",
     lot: ["Дверь передняя правая", "Дверь передняя левая"],
     images: ["img/102-prado-front-doors-1.jpg", "img/103-prado-front-doors-2.jpg"],
-    keywords: "дверь двери передняя синяя белая gx-r прадо prado лк lc"
+    keywords: "дверь двери передняя синяя белая gx-r прадо prado лк lc прадо 120 prado120 лк120 гх 470 gx470"
   },
   {
     id: "gx470-tailgates",
@@ -672,7 +672,7 @@ window.PRODUCTS = [
   },
   {
     id: "fenders-gx470",
-    title: "Крылья передние Land Cruiser 120 / Lexus GX 470",
+    title: "Крылья передние Prado 120 / Lexus GX 470",
     category: "body",
     models: ["Prado 120", "Lexus GX 470"],
     short: "Передние крылья серые, красные и белые.",
@@ -694,7 +694,7 @@ window.PRODUCTS = [
   },
   {
     id: "floor-carpet",
-    title: "Ковёр салона (покрытие пола)",
+    title: "Ковёр салона Land Cruiser 100 / Lexus LX 470",
     category: "interior",
     models: ["Land Cruiser 100", "Lexus LX 470"],
     short: "Ворсовое покрытие пола, бежевое.",
@@ -705,7 +705,7 @@ window.PRODUCTS = [
   },
   {
     id: "armrest-box",
-    title: "Подлокотник-бокс центральной консоли",
+    title: "Подлокотник-бокс центральной консоли Land Cruiser 100 / Lexus LX 470",
     category: "interior",
     models: ["Land Cruiser 100", "Lexus LX 470"],
     short: "Подлокотник с боксом, бежевый и серый.",
@@ -771,14 +771,14 @@ window.PRODUCTS = [
   },
   {
     id: "corner-lamps",
-    title: "Угловые указатели поворота",
+    title: "Угловые указатели поворота Land Cruiser 100",
     category: "optics",
-    models: [],
+    models: ["Land Cruiser 100"],
     short: "Угловые повторители поворотов Toyota и Lexus.",
     description: "Угловые указатели поворота (повторители) в упаковке, левые и правые. Для каких моделей подходят, уточняйте в WhatsApp.",
     lot: ["Указатель левый", "Указатель правый"],
     images: ["img/128-corner-lamps-1.jpg"],
-    keywords: "указатель поворота повторитель угловой поворотник лампа оптика тойота лексус"
+    keywords: "указатель поворота повторитель угловой поворотник лампа оптика тойота лексус ленд крузер 100 лк100 lc100 81611-60240 81621-60220"
   },
   {
     id: "door-sill-moldings",
@@ -815,7 +815,7 @@ window.PRODUCTS = [
   },
   {
     id: "outer-door-handles",
-    title: "Наружные ручки дверей (хром)",
+    title: "Наружные ручки дверей Land Cruiser 100 / Lexus LX 470 (хром)",
     category: "body",
     models: ["Land Cruiser 100", "Lexus LX 470"],
     short: "Наружные хромированные ручки в заводской плёнке.",
@@ -837,7 +837,7 @@ window.PRODUCTS = [
   },
   {
     id: "switch-blocks",
-    title: "Блоки кнопок и переключателей",
+    title: "Блоки кнопок и переключателей Land Cruiser 100 / Lexus LX 470",
     category: "interior",
     models: ["Lexus LX 470", "Land Cruiser 100"],
     short: "Блоки с кнопками аварийки, обогрева и режимов.",
@@ -859,24 +859,24 @@ window.PRODUCTS = [
   },
   {
     id: "mirrors",
-    title: "Боковые зеркала",
+    title: "Боковые зеркала GX 470, Land Cruiser 200, Prado 150 и др.",
     category: "body",
-    models: [],
+    models: ["Lexus GX 470", "Land Cruiser 200", "Prado 150"],
     short: "Боковые зеркала разных моделей.",
     description: "Боковые зеркала Toyota и Lexus для разных моделей и годов: левые, правые, с повторителями. Подберём по VIN, пришлём фото в WhatsApp.",
     lot: ["Зеркала левые и правые"],
     images: ["img/141-mirrors-1.jpg"],
-    keywords: "зеркало зеркала боковые левое правое повторитель лексус тойота"
+    keywords: "зеркало зеркала боковые левое правое повторитель лексус тойота гх 470 gx470 ленд крузер 200 лк200 прадо 150"
   },
   {
     id: "glass",
-    title: "Автостёкла (двери, багажник, боковые)",
+    title: "Автостёкла Land Cruiser 100, Lexus LX 470, GX 470 и др.",
     category: "body",
-    models: [],
+    models: ["Land Cruiser 100", "Lexus LX 470", "Lexus GX 470"],
     short: "Стёкла дверей и багажника, разные модели.",
     description: "Автостёкла Toyota и Lexus: стёкла дверей, багажника, боковые и задние. Подберём по VIN, пришлём фото в WhatsApp.",
     lot: ["Стёкла дверей", "Стёкла багажника"],
     images: ["img/142-glass-1.jpg", "img/143-glass-2.jpg"],
-    keywords: "стекло стёкла автостёкла дверное багажника боковое заднее лобовое"
+    keywords: "стекло стёкла автостёкла дверное багажника боковое заднее лобовое ленд крузер 100 лк100 lc100 лх 470 lx470 гх 470 gx470"
   }
 ];

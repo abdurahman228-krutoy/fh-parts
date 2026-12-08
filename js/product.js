@@ -55,7 +55,7 @@
           '<dt>Категория</dt><dd>' + U.esc(catName) + '</dd>' +
           '<dt>Подходит для</dt><dd>' + U.esc(models) + '</dd>' +
           '<dt>Артикул</dt><dd>' + U.skuOf(p) + '</dd>' +
-          '<dt>Склад</dt><dd>Дубай, ОАЭ</dd>' +
+          '<dt>Склад</dt><dd>Казахстан, г. Алматы, ул. Соболева, 118</dd>' +
         '</dl></div>' +
         videoHtml +
         '<div class="actions">' +
