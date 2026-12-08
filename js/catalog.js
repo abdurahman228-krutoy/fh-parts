@@ -165,6 +165,6 @@
   var params = new URLSearchParams(location.search);
   state.q = params.get("q") || "";
   state.cat = params.get("cat") || "";
-  state.model = params.get("model") || "";
+  state.model = params.get("model") || (window.FH_PAGE && window.FH_PAGE.model) || "";
   update(false);
 })();

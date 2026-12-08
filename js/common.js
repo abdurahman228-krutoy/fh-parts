@@ -46,7 +46,10 @@
     return "FH-" + String(i + 1).padStart(3, "0");
   }
 
+  /* На собранном сайте (tools/build.mjs) у каждого товара своя страница /zapchasti/<id>/.
+     Без сборки (локально, GitHub Pages) работает старая ссылка product.html?id=. */
   function productUrl(p) {
+    if (window.FH_BUILD) return "/zapchasti/" + encodeURIComponent(p.id) + "/";
     return "product.html?id=" + encodeURIComponent(p.id);
   }
 

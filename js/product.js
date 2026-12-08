@@ -3,7 +3,7 @@
   var U = window.FHU;
   var PRODUCTS = window.PRODUCTS;
   var app = document.getElementById("app");
-  var id = new URLSearchParams(location.search).get("id");
+  var id = (window.FH_PAGE && window.FH_PAGE.id) || new URLSearchParams(location.search).get("id");
   var p = PRODUCTS.filter(function (x) { return x.id === id; })[0];
 
   if (!p) {
@@ -11,9 +11,9 @@
     return;
   }
 
-  document.title = p.title + ": FH Parts";
+  document.title = p.title + " — купить в Алматы | FH Parts";
   var meta = document.querySelector('meta[name="description"]');
-  if (meta) meta.setAttribute("content", p.short + " Контрактные запчасти из Дубая, доставка в РФ и КЗ.");
+  if (meta) meta.setAttribute("content", p.short + " Контрактная запчасть из Дубая, склад в Алматы (ул. Соболева, 118). Доставка по Казахстану и в Россию. WhatsApp +7 707 243 50 59.");
 
   var catName = U.categoryName(p.category);
   var models = (p.models && p.models.length) ? p.models.join(", ") : "Уточняйте по VIN";
@@ -21,7 +21,7 @@
   var thumbs = "";
   if (p.images.length > 1) {
     thumbs = '<div class="thumbs">' + p.images.map(function (src, i) {
-      return '<button class="thumb' + (i === 0 ? " active" : "") + '" type="button" data-i="' + i + '" aria-label="Фото ' + (i + 1) + '"><img src="' + src + '" alt="" loading="lazy"></button>';
+      return '<button class="thumb' + (i === 0 ? " active" : "") + '" type="button" data-i="' + i + '" aria-label="Фото ' + (i + 1) + '"><img src="' + src + '" alt="' + U.esc(p.title) + ', фото ' + (i + 1) + '" loading="lazy"></button>';
     }).join("") + '</div>';
   }
 

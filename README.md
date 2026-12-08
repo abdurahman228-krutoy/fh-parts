@@ -22,6 +22,21 @@ python3 -m http.server 8123
 1. Положите фото в `img/` (квадрат 900×900).
 2. Скопируйте любой блок в `data/products.js` и поправьте поля.
 
-## Деплой на GitHub Pages
+## Боевой сайт: https://fhparts.online
 
-Settings → Pages → Branch: `main`, папка `/ (root)`.
+Сайт в корне репозитория работает и без сборки (ссылки вида `product.html?id=...`).
+На боевой сервер он выкладывается после сборки `tools/build.mjs` — она нужна для поиска Google:
+
+- у каждого товара своя страница `/zapchasti/<id>/`, у каждой модели — `/zapchasti/model/<модель>/`;
+- текст страниц уже есть в HTML (собирается тем же `js/product.js` и `js/catalog.js`, дизайн не меняется);
+- заголовки и описания для поиска, разметка Schema.org (магазин в Алматы, товары), превью для WhatsApp/Telegram;
+- `sitemap.xml`, `robots.txt`, WebP-копии фото.
+
+Добавлять товары можно как раньше — через `data/products.js`, страницы и sitemap соберутся сами.
+
+```bash
+cd tools && npm install   # один раз
+node build.mjs            # результат в папке dist/
+```
+
+Содержимое `dist/` копируется в `/var/www/fh-parts` на сервере.
