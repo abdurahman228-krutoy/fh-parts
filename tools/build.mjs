@@ -159,8 +159,20 @@ const crumbs = (items) => ({
   itemListElement: items.map(([name, url], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + url }))
 });
 
+/* Название сайта в выдаче Google («FH Parts» вместо домена) — только на главной */
+const websiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": SITE + "/#website",
+  name: STORE.name,
+  alternateName: ["FHParts", "FH Parts Алматы", "fhparts.online"],
+  url: SITE + "/",
+  inLanguage: "ru",
+  publisher: { "@id": SITE + "/#store" }
+};
+
 /* ---------- главная ---------- */
-write("/", render("index.html", { url: "/", jsonld: [storeLd] }));
+write("/", render("index.html", { url: "/", jsonld: [websiteLd, storeLd] }));
 
 /* ---------- страницы товаров ---------- */
 for (const p of PRODUCTS) {
