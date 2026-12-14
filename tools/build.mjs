@@ -139,7 +139,7 @@ const storeLd = {
   "@type": "AutoPartsStore",
   "@id": SITE + "/#store",
   name: STORE.name,
-  description: "Авторазбор и контрактные б/у запчасти Toyota и Lexus из Дубая: Land Cruiser, Prado, Lexus LX и GX. Склад в Алматы, доставка по Казахстану и в Россию.",
+  description: "Авторазбор в Алматы: контрактные б/у запчасти Toyota и Lexus из Дубая — Land Cruiser, Prado, Lexus LX и GX. Доставка по Казахстану и в Россию.",
   url: SITE + "/",
   logo: abs("img/logo.png"),
   image: abs("img/logo.png"),
